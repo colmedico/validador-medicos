@@ -151,9 +151,9 @@ function Ficha({ p }) {
         // Referer; sin Referer las sirve. Por eso no se envía.
         <img
           className="foto"
+          referrerPolicy="no-referrer"
           src={p.imagen_url}
           alt="Foto del profesional"
-          referrerPolicy="no-referrer"
           onError={() => setFotoRota(true)}
         />
       ) : (
