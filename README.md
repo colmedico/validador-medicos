@@ -23,3 +23,4 @@ El endpoint acepta consultas desde cualquier origen, no hace falta configurar na
 La URL está en `src/config.js`.
 - `?matricula=1234` o `?dni=12345678` (con o sin puntos).
 - Límite: 120 consultas por minuto por IP (responde 429 si se supera).
+# validador-medicos
